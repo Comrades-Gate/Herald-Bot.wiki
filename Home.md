@@ -2,6 +2,11 @@
 
 ***
 
+# Invite Herald-Bot to your Discord Server
+https://discord.com/api/oauth2/authorize?client_id=740242436235722782&permissions=8&scope=bot
+
+***
+
 # Command Prefix: `/hb`
 Running the invocation syntax by itself returns nothing. It must be paired with a command (see command index, below).
 
