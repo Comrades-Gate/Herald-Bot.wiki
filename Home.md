@@ -1,4 +1,4 @@
-# Welcome to the Herald-Bot wiki!
+# Welcome to the Herald Bot wiki!
 
 ***
 
