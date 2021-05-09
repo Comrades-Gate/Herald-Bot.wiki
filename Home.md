@@ -7,5 +7,7 @@ Running the invocation syntax by itself returns nothing. It must be paired with 
 
 # Command Index
 `/hbisad` - Returns a nice message to cheer you up.
+
 `/hbquote` - Returns a random quote and the name of who said it.
+
 `/hbsuggest <your_suggestion>` - Embeds a Herald Bot suggestion.
