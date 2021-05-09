@@ -2,8 +2,10 @@
 
 ***
 
-# Invite Herald-Bot to your Discord Server
+# Invite Herald Bot to your Discord Server
 https://discord.com/api/oauth2/authorize?client_id=740242436235722782&permissions=8&scope=bot
+
+Herald Bot is still in **beta development stages**. Thus, the bot will request administrator privileges to ensure complete functionality in your server.
 
 ***
 
