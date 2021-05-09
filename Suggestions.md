@@ -1,8 +1,9 @@
-# Invocation
+# Invocation & Functionality
 `/hbsuggest <string>`
 
-# Usage
 Create an embed in a designated channel (see below) that contains the **suggestion author's Discord name** and **the string of text** provided in the invocation.
+
+***
 
 # main.py
 **Function Name:** suggest(ctx, *, arg):
